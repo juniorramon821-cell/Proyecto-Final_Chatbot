@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#102c50">
+
+    <title>Asistente Virtual | Estatuto Orgánico UASD</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Fondo para cerrar el menú en móviles -->
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <!-- PANEL LATERAL -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="logo-container">
+                <div class="logo">UASD</div>
+
+                <div class="logo-text">
+                    <h2>UASD</h2>
+                    <p>Asistente universitario</p>
+                </div>
+
+                <button
+                    class="close-sidebar"
+                    id="closeSidebar"
+                    aria-label="Cerrar menú"
+                >
+                    &times;
+                </button>
+            </div>
+
+            <button class="new-chat" id="newChat">
+                <span class="plus-icon">+</span>
+                Nueva conversación
+            </button>
+
+            <div class="sidebar-section">
+
+                <div class="section-heading">
+                    <h3>Preguntas sugeridas</h3>
+                    <span class="question-count">35</span>
+                </div>
+
+                <p class="sidebar-description">
+                    Selecciona un tema para consultar el Estatuto.
+                </p>
+
+                <div id="suggestedQuestions"></div>
+
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="footer-icon">U</div>
+
+                <div>
+                    <p>Estatuto Orgánico</p>
+                    <span>Documento oficial · 2012</span>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="main-content">
+
+            <!-- ENCABEZADO -->
+            <header class="topbar">
+
+                <div class="topbar-left">
+
+                    <button
+                        class="menu-button"
+                        id="menuButton"
+                        aria-label="Abrir menú"
+                    >
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+
+                    <div>
+                        <h1>Asistente del Estatuto Orgánico</h1>
+                        <p>Consulta inteligente de la normativa universitaria</p>
+                    </div>
+
+                </div>
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    <span>Asistente disponible</span>
+                </div>
+
+            </header>
+
+            <!-- CONVERSACIÓN -->
+            <section class="chat-area" id="chatArea">
+
+                <div class="chat-inner">
+
+                    <!-- BIENVENIDA -->
+                    <div class="welcome" id="welcome">
+
+                        <div class="welcome-logo">UASD</div>
+
+                        <span class="welcome-tag">
+                            ASISTENTE UNIVERSITARIO
+                        </span>
+
+                        <h2>¿En qué puedo ayudarte?</h2>
+
+                        <p class="welcome-description">
+                            Consulta el Estatuto Orgánico de la Universidad
+                            Autónoma de Santo Domingo mediante preguntas
+                            escritas en lenguaje natural.
+                        </p>
+
+                        <div class="welcome-info">
+
+                            <div class="welcome-info-icon">i</div>
+
+                            <div>
+                                <strong>Información basada en el Estatuto</strong>
+
+                                <p>
+                                    Las respuestas se generan utilizando
+                                    el documento oficial como fuente principal.
+                                    También podrás consultar las referencias
+                                    utilizadas.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="welcome-bottom">
+                            <span class="welcome-line"></span>
+                            <span>Comienza escribiendo una pregunta</span>
+                            <span class="welcome-line"></span>
+                        </div>
+
+                    </div>
+
+                    <!-- MENSAJES -->
+                    <div id="messages"></div>
+
+                </div>
+
+            </section>
+
+            <!-- ÁREA DE ESCRITURA -->
+            <footer class="chat-footer">
+
+                <div class="input-container">
+
+                    <textarea
+                        id="messageInput"
+                        placeholder="Escribe tu pregunta sobre el Estatuto Orgánico..."
+                        rows="1"
+                        aria-label="Escribe tu pregunta"
+                    ></textarea>
+
+                    <button
+                        id="sendButton"
+                        aria-label="Enviar pregunta"
+                        title="Enviar pregunta"
+                    >
+                        <span>Enviar</span>
+                        <span class="send-icon">➤</span>
+                    </button>
+
+                </div>
+
+                <p class="disclaimer">
+                    Las respuestas se basan en el Estatuto Orgánico de la UASD.
+                    Verifica las fuentes para consultar el documento original.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
